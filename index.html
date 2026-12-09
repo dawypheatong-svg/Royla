@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>มหัศจรรย์โลกแห่งร้อยละ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFD23F;--b:#3A86FF;--p:#8338EC;--o:#FF7A1A;--g:#2BB673;--r:#E5484D;--ink:#1d1b3a;--bg:#E6F2FF;--bg2:#FFF4C2;--card:#fff;--line:#c9d6f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f4f2ff;--bg:#16143a;--bg2:#2a2160;--card:#272461;--line:#4a4690}}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Mali','Tahoma',sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:linear-gradient(160deg,var(--bg),var(--bg2));min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--p);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:10px;background:var(--p)}
+nav button{font:inherit;font-size:16px;border:0;border-radius:14px;padding:6px 14px;background:var(--y);color:#3b2a00;box-shadow:0 4px 0 #c99a00;cursor:pointer}
+nav button:active{transform:translateY(3px);box-shadow:0 1px 0 #c99a00}
+main{max-width:980px;margin:0 auto;padding:16px}
+h1,h2,h3{line-height:1.3;margin:.3em 0}
+h1{font-size:clamp(2rem,6vw,3.4rem);color:var(--p);text-shadow:0 3px 0 var(--y)}
+.card{background:var(--card);border-radius:24px;padding:18px;margin:14px 0;box-shadow:0 8px 0 var(--line);border:3px solid var(--line)}
+.btn{font:inherit;font-size:1.1rem;border:0;border-radius:18px;padding:10px 22px;margin:5px;background:var(--p);color:#fff;box-shadow:0 6px 0 #5a1fb5;cursor:pointer}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #5a1fb5}
+.btn.o{background:var(--o);box-shadow:0 6px 0 #b8520a}.btn.b{background:var(--b);box-shadow:0 6px 0 #1f5ccc}.btn.y{background:var(--y);color:#3b2a00;box-shadow:0 6px 0 #c99a00}
+.btn.sm{font-size:.95rem;padding:6px 14px}.btn:disabled{opacity:.45;cursor:not-allowed}
+.hero{text-align:center;padding:20px 0;position:relative}
+.teacher{width:170px;height:170px;margin:10px auto;border-radius:50%;display:grid;place-items:center;font-size:5.5rem;background:radial-gradient(circle at 30% 25%,#fff3,#0000 40%),linear-gradient(145deg,var(--y),var(--o));box-shadow:0 12px 0 #c26a10,0 20px 30px #0003;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.fl{position:absolute;font-size:2.6rem;animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 6px 3px #0003)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mi{cursor:pointer;text-align:center;font-size:1.1rem}.mi .em{font-size:3rem;display:block}.mi:hover{transform:translateY(-4px)}
+.say{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:3px solid var(--b);border-radius:24px;padding:12px 16px;margin:12px 0}
+.say .av{font-size:2.6rem}.say p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:10px auto}
+.grid i{aspect-ratio:1;border-radius:6px;background:var(--line);cursor:pointer;transition:.15s}
+.grid i.on{background:linear-gradient(145deg,var(--y),var(--o));box-shadow:0 2px 0 #c26a10;transform:scale(1.02)}
+.minis{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.minis div{text-align:center;width:120px}.minis .grid{gap:1px;max-width:110px}.minis .grid i{border-radius:2px;cursor:default}
+.big{font-size:1.5rem;color:var(--p)}
+table{border-collapse:collapse;width:100%}td,th{border:2px solid var(--line);padding:6px;text-align:center}th{background:var(--b);color:#fff}
+input,select{font:inherit;font-size:1.1rem;padding:6px 10px;border-radius:12px;border:3px solid var(--b);width:120px;background:var(--card);color:var(--ink)}
+input[type=range]{width:100%;padding:0;border:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qt{font-size:1.25rem;font-weight:700;margin:8px 0}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.opt{font:inherit;font-size:1.15rem;border:3px solid var(--b);background:var(--card);color:var(--ink);border-radius:16px;padding:10px;box-shadow:0 5px 0 var(--b);cursor:pointer}
+.opt.ok{background:var(--g);color:#fff;border-color:var(--g);box-shadow:0 5px 0 #187a4a}.opt.no{background:var(--r);color:#fff;border-color:var(--r);box-shadow:none;opacity:.7}
+.fb{margin:8px 0;padding:8px 12px;border-radius:14px;font-weight:700}.fb.good{background:#d6f5e6;color:#0b5c33}.fb.bad{background:#ffe3e3;color:#8a1c1f}
+.hint,.steps{background:var(--bg2);border-left:6px solid var(--o);padding:6px 12px;border-radius:12px;margin:6px 0}.hid{display:none}
+.steps p{margin:2px 0}.prog{font-weight:700;color:var(--p)}
+.tag{display:inline-grid;gap:2px;text-align:center;font-size:1.3rem;background:#fff;color:#1d1b3a;border:4px dashed var(--o);border-radius:20px;padding:14px 26px;box-shadow:0 8px 0 #0002;animation:sw 2s ease-in-out infinite;transform-origin:top}
+@keyframes sw{50%{transform:rotate(3deg)}}.tag .e{font-size:3.4rem}.tag s{color:#777}.sale{background:var(--r);color:#fff;border-radius:12px;padding:0 10px;font-weight:700}
+.prods{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.prods button{font:inherit;border:3px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:8px 12px;cursor:pointer;box-shadow:0 5px 0 var(--line)}.prods button.on{border-color:var(--p);box-shadow:0 5px 0 var(--p);transform:translateY(-3px)}
+.bar{height:34px;border-radius:12px;margin:6px 0;color:#fff;padding:0 10px;display:flex;align-items:center;transition:width .6s;white-space:nowrap}
+.pair{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.pair button{font:inherit;font-size:1.2rem;min-height:70px;border:3px solid var(--p);background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--p);cursor:pointer}
+.pair button.s{background:var(--y);color:#3b2a00}.pair button.d{background:var(--g);color:#fff;border-color:var(--g);box-shadow:none;cursor:default}
+.shake{animation:shk .3s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.rv{border-left:6px solid var(--g);padding:4px 10px;margin:8px 0}.rv.x{border-color:var(--r)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:560px){body{font-size:17px}.pair{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<nav><button onclick="go('home')">🏠 หน้าแรก</button><button onclick="go('menu')">📚 บทเรียน</button><button onclick="go('games')">🎮 เกม</button><button onclick="go('quiz')">📝 แบบทดสอบ</button></nav>
+<main id="app"></main>
+<script>
+const $=id=>document.getElementById(id),h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.innerHTML=x;return e};
+const R=(a,b)=>Math.floor(Math.random()*(b-a+1))+a,pick=a=>a[R(0,a.length-1)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const rd=n=>Math.round(n*100)/100,fmt=n=>rd(n).toLocaleString('en-US');
+const app=$('app');
+const PR=[{n:'เสื้อ',e:'👕',p:500,c:200},{n:'รองเท้า',e:'👟',p:800,c:400},{n:'กระเป๋า',e:'🎒',p:600,c:300},{n:'ของเล่น',e:'🧸',p:300,c:150},{n:'อุปกรณ์การเรียน',e:'✏️',p:200,c:100}];
+function opts(a,s,max=1e9){const S=new Set([a]);for(const c of shuf([a+s,a-s,a+2*s,a-2*s,a+3*s,a*2,a/2])){if(S.size>=4)break;if(c>0&&c<=max)S.add(rd(c))}let k=4;while(S.size<4){S.add(a-k*s>0?a-k*s:a+k*s);k++}return shuf([...S])}
+/* ตัวสร้างโจทย์ของแต่ละบท */
+const G={
+1(){const n=pick([10,20,25,30,40,45,60,75,80,90]);return{t:`ตาราง 100 ช่อง ระบายสีไว้ ${n} ช่อง คิดเป็นร้อยละเท่าไร`,a:n,o:opts(n,5,100),u:'%',hint:'ร้อยละ คือ จำนวนที่เทียบกับ 100 ช่อง',steps:['ทั้งหมดมี 100 ช่อง',`ระบายสี ${n} ช่อง = ${n} ใน 100`,`ดังนั้นเป็น ${n}%`]}},
+2(){if(Math.random()<.5){const d=pick([0.5,0.25,0.75,0.2,0.4,0.6,0.35,0.9]),p=rd(d*100);return{t:`ทศนิยม ${d} เขียนเป็นร้อยละได้เท่าไร`,a:p,o:opts(p,5,100),u:'%',hint:'นำ 100 มาคูณ',steps:[`${d} × 100 = ${p}`,`ดังนั้นเป็น ${p}%`]}}
+ const[a,b]=pick([[1,2],[1,4],[3,4],[1,5],[2,5],[3,5],[4,5],[1,10],[7,10],[3,20],[9,20],[1,20]]),p=a*100/b;return{t:`เศษส่วน ${a}/${b} เขียนเป็นร้อยละได้เท่าไร`,a:p,o:opts(p,5,100),u:'%',hint:'ทำส่วนให้เป็น 100 โดยคูณทั้งเศษและส่วนด้วยจำนวนเดียวกัน',steps:[`${b} × ${100/b} = 100 จึงคูณเศษและส่วนด้วย ${100/b}`,`${a}/${b} = ${p}/100`,`ดังนั้นเป็น ${p}%`]}},
+3(){const p=pick([5,10,15,20,25,30,40,50,60,75]),N=pick([200,300,400,500,600,800,1000,1200,2000]),x=p*N/100;return{t:`${p}% ของ ${N} เท่ากับเท่าไร`,a:x,o:opts(x,Math.max(5,x/5),1e9),u:'',hint:'นำร้อยละคูณจำนวนทั้งหมด แล้วหารด้วย 100',steps:['สูตร: (ร้อยละ × จำนวนทั้งหมด) ÷ 100',`= (${p} × ${N}) ÷ 100`,`= ${p*N} ÷ 100`,`= ${x}`]}},
+4(){const it=pick(PR),N=it.p,d=pick([10,20,25,30,40,50]),x=N*d/100,a=N-x;return{t:`${it.e} ${it.n}ราคา ${N} บาท ลดราคา ${d}% ต้องจ่ายเงินกี่บาท`,a,o:opts(a,Math.max(10,N/10)),u:' บาท',hint:'หาเงินที่ลดก่อน แล้วนำไปลบออกจากราคาเดิม',wrong:v=>v===x?'ตัวเลขนี้คือเงินที่ลดนะ ต้องนำไปลบออกจากราคาเดิมอีกขั้น':'ตรวจดูว่าคำนวณเงินที่ลดและนำไปลบถูกหรือยัง',steps:[`เงินที่ลด = (${d} × ${N}) ÷ 100 = ${x} บาท`,`ราคาหลังลด = ${N} − ${x} = ${a} บาท`]}},
+5(){const c=pick([100,200,400,500,800,1000]),p=pick([10,20,25,50]),s=c+c*p/100;return{t:`ซื้อสินค้ามา ${c} บาท ขายไป ${s} บาท ได้กำไรร้อยละเท่าไร`,a:p,o:opts(p,5,100),u:'%',hint:'กำไร = ราคาขาย − ต้นทุน แล้วนำไปหารด้วยต้นทุน คูณ 100',wrong:v=>v===s-c?'นี่คือกำไรเป็นบาท ต้องนำไปหารต้นทุนแล้วคูณ 100 ต่ออีกนิด':'อย่าลืมหารด้วย "ต้นทุน" นะ',steps:[`กำไร = ${s} − ${c} = ${s-c} บาท`,`ร้อยละของกำไร = (${s-c} ÷ ${c}) × 100`,`= ${p}%`]}},
+6(){const c=pick([100,200,400,500,800,1000]),p=pick([10,20,25,40,50]),s=c-c*p/100;return{t:`ซื้อสินค้ามา ${c} บาท ขายไป ${s} บาท ขาดทุนร้อยละเท่าไร`,a:p,o:opts(p,5,100),u:'%',hint:'ขาดทุน = ต้นทุน − ราคาขาย แล้วหารด้วยต้นทุน คูณ 100',wrong:v=>v===c-s?'นี่คือเงินที่ขาดทุนเป็นบาท ต้องนำไปหารต้นทุนแล้วคูณ 100 ต่อ':'ตรวจดูว่าหารด้วย "ต้นทุน" หรือยัง',steps:[`ขาดทุน = ${c} − ${s} = ${c-s} บาท`,`ร้อยละของการขาดทุน = (${c-s} ÷ ${c}) × 100`,`= ${p}%`]}}};
+const lab=(q,v)=>q.lab?q.lab(v):fmt(v)+(q.u||'');
+/* ระบบตรวจคำตอบ + คำใบ้ + วิธีทำ */
+function ask(box,q,done){box.innerHTML='';let wrong=0,ok=false;
+ const fb=h('div','fb'),st=h('div','steps hid'),hi=h('div','hint hid','💡 '+(q.hint||'')),hb=h('button','btn sm o','💡 คำใบ้'),sb=h('button','btn sm b','🪜 วิธีทำทีละขั้น'),nx=h('button','btn sm hid','ข้อต่อไป ➡️');
+ sb.disabled=true;sb.title='ลองตอบก่อนนะ';hb.onclick=()=>hi.classList.toggle('hid');
+ sb.onclick=()=>{st.innerHTML=q.steps.map((s,i)=>`<p>${i+1}) ${s}</p>`).join('');st.classList.toggle('hid')};
+ nx.onclick=()=>done(wrong===0);
+ const chk=(v,b)=>{if(ok)return;sb.disabled=false;if(Math.abs(v-q.a)<1e-9){ok=true;fb.className='fb good';fb.textContent='🎉 ถูกต้อง! เก่งมาก';b&&b.classList.add('ok');nx.classList.remove('hid')}else{wrong++;fb.className='fb bad';fb.textContent='🤔 ยังไม่ใช่นะ '+(q.wrong?q.wrong(v):'ลองคิดอีกครั้ง ใช้คำใบ้ได้นะ');if(b){b.disabled=true;b.classList.add('no')}}};
+ box.append(h('div','qt',q.t));
+ if(q.o){const o=h('div','opts');q.o.forEach(v=>{const b=h('button','opt',lab(q,v));b.onclick=()=>chk(v,b);o.append(b)});box.append(o)}
+ else{const r=h('div','row'),i=h('input');i.type='number';i.inputMode='decimal';const b=h('button','btn sm','ตรวจคำตอบ');b.onclick=()=>{if(i.value===''){fb.className='fb bad';fb.textContent='กรอกคำตอบก่อนนะ';return}chk(+i.value)};r.append(i,b);box.append(r)}
+ box.append(hb,sb,hi,st,fb,nx)}
+function series(box,gen,n,pts){let i=0,s=0;const step=()=>{box.innerHTML='';if(i>=n){box.append(h('div','card',`<h3>ครบ ${n} ข้อแล้ว 🏆</h3><p>ตอบถูกในครั้งแรก ${s} ข้อ${pts?` · ได้ ${s*10} คะแนน`:''}</p>`));const b=h('button','btn','เล่นอีกครั้ง 🔁');b.onclick=()=>{i=0;s=0;step()};box.append(b);return}
+ box.append(h('div','prog',`ข้อ ${i+1}/${n}${pts?` · ⭐ ${s*10} คะแนน`:''}`));const q=h('div');box.append(q);ask(q,gen(),f=>{if(f)s++;i++;step()})};step()}
+/* ตาราง 100 ช่อง */
+function grid(n,click){const g=h('div','grid');for(let i=0;i<100;i++){const c=h('i',i<n?'on':'');if(click)c.onclick=()=>click(i+1);g.append(c)}return g}
+const say=t=>`<div class="say"><span class="av">🧑‍🏫</span><p>${t}</p></div>`;
+/* จับคู่ค่าที่เท่ากัน */
+function pairs(box){const V=[[1,2,50],[1,4,25],[3,4,75],[1,5,20],[2,5,40],[3,5,60],[1,10,10],[9,10,90]],cards=[];
+ shuf(V).slice(0,4).forEach((v,k)=>{const f={a:`${v[0]}/${v[1]}`,b:String(v[2]/100),c:v[2]+'%'},ks=shuf(['a','b','c']).slice(0,2);ks.forEach(x=>cards.push({k,t:f[x]}))});
+ let sel=null,found=0,tries=0;box.innerHTML='<p>แตะการ์ด 2 ใบที่มีค่าเท่ากัน (เศษส่วน ทศนิยม ร้อยละ)</p>';const g=h('div','pair'),fb=h('div','fb');
+ shuf(cards).forEach(c=>{const b=h('button','',c.t);b.onclick=()=>{if(b.classList.contains('d')||b===sel?.b)return;if(!sel){sel={b,c};b.classList.add('s');return}
+  tries++;if(sel.c.k===c.k){[sel.b,b].forEach(x=>{x.classList.remove('s');x.classList.add('d')});found++;fb.className='fb good';fb.textContent='✅ ถูกต้อง! ค่าเท่ากัน';if(found===4){fb.textContent=`🏆 จับคู่ครบแล้ว! ใช้ ${tries} ครั้ง (ต่ำสุดคือ 4 ครั้ง)`}}
+  else{const a=sel.b;fb.className='fb bad';fb.textContent='🤔 ยังไม่เท่ากันนะ ลองเปรียบเทียบเป็นร้อยละดู';[a,b].forEach(x=>x.classList.add('shake'));setTimeout(()=>[a,b].forEach(x=>x.classList.remove('shake','s')),350)}sel=null};g.append(b)});
+ const re=h('button','btn sm','เริ่มใหม่ 🔁');re.onclick=()=>pairs(box);box.append(g,fb,re)}
+/* จำลองร้านค้า: ส่วนลด */
+function discSim(box){let s=0,d=20;box.innerHTML='';const pr=h('div','prods'),sl=h('input'),dl=h('b','',d+'%'),out=h('div');sl.type='range';sl.min=0;sl.max=90;sl.step=5;sl.value=d;
+ const draw=()=>{const p=PR[s],x=p.p*d/100;[...pr.children].forEach((b,i)=>b.classList.toggle('on',i===s));dl.textContent=d+'%';out.innerHTML=`<div class="tag"><span class="e">${p.e}</span><b>${p.n}</b><s>${fmt(p.p)} บาท</s><span class="sale">ลด ${d}%</span></div><p>เงินที่ลด = (${d} × ${p.p}) ÷ 100 = <b>${fmt(x)}</b> บาท</p><p>ราคาหลังลด = ${p.p} − ${fmt(x)} = <b class="big">${fmt(p.p-x)}</b> บาท</p>`};
+ PR.forEach((p,i)=>{const b=h('button','',`${p.e} ${p.n}<br>${p.p} บาท`);b.onclick=()=>{s=i;draw()};pr.append(b)});sl.oninput=()=>{d=+sl.value;draw()};
+ box.append(h('p','','👆 คลิกเลือกสินค้า แล้วเลื่อนเปลี่ยนส่วนลด'),pr,h('div','row','ส่วนลด:'),sl,dl,out);draw()}
+/* จำลองร้านค้า: กำไร/ขาดทุน */
+function profSim(box,f){let s=0;box.innerHTML='';const pr=h('div','prods'),inp=h('input'),out=h('div'),r=h('div','row');inp.type='number';inp.min=0;
+ const draw=()=>{const p=PR[s],c=p.c,v=+inp.value;[...pr.children].forEach((b,i)=>b.classList.toggle('on',i===s));
+  if(!inp.value||v<=0){out.innerHTML='<p>ใส่ราคาขายที่มากกว่า 0 ก่อนนะ</p>';return}
+  const df=rd(v-c),pc=rd(Math.abs(df)/c*100);
+  out.innerHTML=df>0?`<p>${p.e} ต้นทุน ${c} ขาย ${fmt(v)}</p><p>กำไร = ${fmt(v)} − ${c} = <b>${fmt(df)}</b> บาท</p><p>ร้อยละของกำไร = (${fmt(df)} ÷ ${c}) × 100 = <b class="big">${fmt(pc)}%</b> 😄</p><div class="bar" style="width:${Math.min(100,pc)}%;background:var(--g)">กำไร ${fmt(pc)}%</div>`:df<0?`<p>${p.e} ต้นทุน ${c} ขาย ${fmt(v)}</p><p>ขาดทุน = ${c} − ${fmt(v)} = <b>${fmt(-df)}</b> บาท</p><p>ร้อยละของการขาดทุน = (${fmt(-df)} ÷ ${c}) × 100 = <b class="big">${fmt(pc)}%</b> 😢</p><div class="bar" style="width:${Math.min(100,pc)}%;background:var(--r)">ขาดทุน ${fmt(pc)}%</div>`:`<p>ขายเท่าต้นทุน ไม่กำไรไม่ขาดทุน 😐</p>`};
+ PR.forEach((p,i)=>{const b=h('button','',`${p.e} ${p.n}<br>ต้นทุน ${p.c}`);b.onclick=()=>{s=i;inp.value=f?Math.round(PR[i].c*.75):Math.round(PR[i].c*1.25);draw()};pr.append(b)});
+ inp.value=f?Math.round(PR[0].c*.75):Math.round(PR[0].c*1.25);inp.oninput=draw;r.append('ราคาขาย (บาท):',inp);
+ box.append(h('p','','👆 เลือกสินค้าที่จะขาย แล้วตั้งราคาขายเอง'),pr,r,out);draw()}
+/* บทเรียน */
+const LT=['ความหมายของร้อยละ','การเขียนร้อยละ','การหาค่าร้อยละ','การคำนวณส่วนลด','การคำนวณกำไร','การคำนวณขาดทุน'],LE=['💯','🔄','🧮','🏷️','📈','📉'];
+const L={
+1(b){let t=R(2,19)*5;b.innerHTML=say('<b>ร้อยละ</b> คือ จำนวนที่เทียบกับ 100 เช่น 1% คือ 1 ใน 100, 25% คือ 25 ใน 100, 50% คือ 50 ใน 100 และ 100% คือทั้งหมด')+'<div class="card"><h3>แตะช่องเพื่อระบายสี</h3><div id="g1"></div><p id="v1" class="big"></p><button class="btn sm y" id="r1">ล้างสี</button></div><div class="card"><h3>ตัวอย่าง</h3><div class="minis" id="mn"></div></div><div class="card"><h3>ท้าทาย</h3><div id="ch"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>';
+ const draw=n=>{$('g1').innerHTML='';$('g1').append(grid(n,draw));$('v1').textContent=`ระบายสี ${n} ช่อง = ${n} ใน 100 = ${n}%`};draw(0);$('r1').onclick=()=>draw(0);
+ [25,50,75,100].forEach(n=>{const d=h('div','',`<b>${n}%</b>`);d.prepend(grid(n));$('mn').append(d)});
+ let cur=0;const chd=()=>{t=R(2,19)*5;cur=0;const c=$('ch');c.innerHTML=`<p>ระบายสีให้ได้ <b>${t}%</b> แล้วกดตรวจ</p>`;const gg=h('div'),fb=h('div','fb'),ck=h('button','btn sm','ตรวจคำตอบ'),nw=h('button','btn sm b','โจทย์ใหม่');const dr=n=>{cur=n;gg.innerHTML='';gg.append(grid(n,dr))};dr(0);ck.onclick=()=>{if(cur===t){fb.className='fb good';fb.textContent='🎉 ถูกต้อง!'}else{fb.className='fb bad';fb.textContent=cur===0?'ยังไม่ได้ระบายสีเลยนะ แตะช่องที่ต้องการ':`🤔 ตอนนี้ระบาย ${cur}% ${cur<t?'ยังน้อยไป':'มากไป'} ลองใหม่`}};nw.onclick=chd;c.append(gg,ck,nw,fb)};chd();
+ series($('pr'),G[1],3)},
+2(b){b.innerHTML=say('เศษส่วนเป็นร้อยละ: ทำส่วนให้เป็น 100 เช่น 1/5 = 20/100 = 20% ส่วนทศนิยมให้คูณ 100 เช่น 0.5 × 100 = 50%')+`<div class="card"><table><tr><th>เศษส่วน</th><th>ทศนิยม</th><th>ร้อยละ</th></tr><tr><td>1/2</td><td>0.5</td><td>50%</td></tr><tr><td>1/4</td><td>0.25</td><td>25%</td></tr><tr><td>3/4</td><td>0.75</td><td>75%</td></tr><tr><td>1/5</td><td>0.2</td><td>20%</td></tr></table></div><div class="card"><h3>เครื่องแปลง</h3><div class="row"><input id="fa" type="number" value="3"> / <input id="fb" type="number" value="5"></div><p id="fo"></p></div><div class="card"><h3>จับคู่</h3><div id="pp"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>`;
+ const u=()=>{const a=+$('fa').value,c=+$('fb').value;$('fo').innerHTML=c>0?`${a}/${c} = ${fmt(a/c)} = <b class="big">${fmt(a/c*100)}%</b>`:'ส่วนต้องมากกว่า 0'};$('fa').oninput=u;$('fb').oninput=u;u();pairs($('pp'));series($('pr'),G[2],4)},
+3(b){b.innerHTML=say('<b>ค่าร้อยละ = (ร้อยละ × จำนวนทั้งหมด) ÷ 100</b><br>เช่น 20% ของ 500 = (20 × 500) ÷ 100 = 100')+'<div class="card"><h3>เครื่องคำนวณ</h3><div class="row"><input id="cp" type="number" value="20">% ของ<input id="cn" type="number" value="500"></div><div id="co"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>';
+ const u=()=>{const p=+$('cp').value,N=+$('cn').value;if(p<0||N<0||$('cp').value===''||$('cn').value===''){$('co').textContent='กรอกตัวเลขที่ไม่ติดลบ';return}const x=rd(p*N/100);$('co').innerHTML=`<p>= (${p} × ${N}) ÷ 100</p><p>= ${fmt(p*N)} ÷ 100 = <b class="big">${fmt(x)}</b></p>`;const g=grid(Math.min(100,Math.round(p)));$('co').append(h('p','',`ช่องสีส้ม ${Math.min(100,Math.round(p))} ใน 100 ช่อง แทน ${fmt(p)}% ของทั้งหมด`),g)};$('cp').oninput=u;$('cn').oninput=u;u();series($('pr'),G[3],4)},
+4(b){b.innerHTML=say('<b>เงินที่ลด = (ร้อยละที่ลด × ราคาปกติ) ÷ 100</b><br><b>ราคาหลังลด = ราคาปกติ − เงินที่ลด</b><br>เสื้อ 500 บาท ลด 20% → ลด 100 บาท → จ่าย 400 บาท')+'<div class="card"><h3>ร้านค้าจำลอง</h3><div id="sh"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>';discSim($('sh'));series($('pr'),G[4],4)},
+5(b){b.innerHTML=say('<b>ต้นทุน</b> คือ ราคาที่ซื้อมา <b>ราคาขาย</b> คือ ราคาที่ขายออก<br><b>กำไร = ราคาขาย − ต้นทุน</b><br><b>ร้อยละของกำไร = (กำไร ÷ ต้นทุน) × 100</b><br>ซื้อ 200 ขาย 250 → กำไร 50 → (50 ÷ 200) × 100 = 25%')+'<div class="card"><h3>เปิดร้านขายของ</h3><div id="sh"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>';profSim($('sh'),0);series($('pr'),G[5],4)},
+6(b){b.innerHTML=say('<b>ขาดทุน = ต้นทุน − ราคาขาย</b><br><b>ร้อยละของการขาดทุน = (ขาดทุน ÷ ต้นทุน) × 100</b><br>ซื้อ 400 ขาย 300 → ขาดทุน 100 → (100 ÷ 400) × 100 = 25%')+'<div class="card"><h3>เปรียบเทียบกำไรและขาดทุน</h3><p>😄 ซื้อ 200 ขาย 250 กำไร 25%</p><div class="bar" style="width:25%;background:var(--g)">กำไร 25%</div><p>😢 ซื้อ 400 ขาย 300 ขาดทุน 25%</p><div class="bar" style="width:25%;background:var(--r)">ขาดทุน 25%</div><p>ขายสูงกว่าต้นทุน = กำไร ขายต่ำกว่าต้นทุน = ขาดทุน</p></div><div class="card"><h3>เปิดร้านขายของ</h3><div id="sh"></div></div><div class="card"><h3>แบบฝึกหัด</h3><div id="pr"></div></div>';profSim($('sh'),1);series($('pr'),G[6],4)}};
+/* เกม */
+function g2gen(){if(Math.random()<.5)return G[4]();const m=shuf(PR).slice(0,2).map(p=>({...p,d:pick([10,20,30,40,50])}));const sv=m.map(p=>p.p*p.d/100);if(sv[0]===sv[1])m[1].d=m[0].d===50?10:m[0].d+10;const s2=m.map(p=>p.p*p.d/100);
+ return{t:`🛍️ ร้าน ก. ${m[0].e}${m[0].n} ${m[0].p} บาท ลด ${m[0].d}% / ร้าน ข. ${m[1].e}${m[1].n} ${m[1].p} บาท ลด ${m[1].d}% ซื้อร้านไหนประหยัดเงินได้มากกว่า`,o:[0,1],lab:v=>v?'ร้าน ข.':'ร้าน ก.',a:s2[0]>s2[1]?0:1,hint:'หาเงินที่ลดของแต่ละร้านแล้วเปรียบเทียบ',steps:[`ร้าน ก. ลด (${m[0].d} × ${m[0].p}) ÷ 100 = ${s2[0]} บาท`,`ร้าน ข. ลด (${m[1].d} × ${m[1].p}) ÷ 100 = ${s2[1]} บาท`,`ร้านที่ลดมากกว่าประหยัดกว่า`]}}
+function merchant(box){let cash=1000,r=0;const N=5,step=()=>{box.innerHTML='';if(r>=N){box.append(h('div','card',`<h3>จบเกม 🏁</h3><p>เงินทุนสุดท้าย <b class="big">${fmt(cash)}</b> บาท (เริ่มต้น 1,000) ${cash>1000?'เก่งมาก ได้กำไร! 🎉':cash<1000?'ขาดทุน ลองใหม่นะ 💪':'เท่าทุน'}</p>`));const b=h('button','btn','เล่นอีกครั้ง 🔁');b.onclick=()=>{cash=1000;r=0;step()};box.append(b);return}
+ const it=pick(PR),c=it.c;box.append(h('p','prog',`รอบ ${r+1}/${N} · 💰 เงินทุน ${fmt(cash)} บาท`),h('p','',`ซื้อ ${it.e} ${it.n} มาต้นทุน ${c} บาท เลือกราคาขาย:`));const row=h('div','prods');
+ shuf([.75,.9,1.2,1.5]).slice(0,3).forEach(f=>{const s=rd(c*f),bt=h('button','',s+' บาท');bt.onclick=()=>{const df=rd(s-c),pc=rd(Math.abs(df)/c*100);box.innerHTML='';box.append(h('p','prog',`รอบ ${r+1}/${N}`));const q=h('div');box.append(q);
+  ask(q,{t:`ต้นทุน ${c} ขาย ${s} บาท ${df>0?'ได้กำไร':'ขาดทุน'}กี่เปอร์เซ็นต์ (ตอบเป็นตัวเลข)`,a:pc,hint:`${df>0?'กำไร = ขาย − ต้นทุน':'ขาดทุน = ต้นทุน − ขาย'} แล้วหารต้นทุน คูณ 100`,steps:[`${df>0?'กำไร':'ขาดทุน'} = ${fmt(Math.abs(df))} บาท`,`(${fmt(Math.abs(df))} ÷ ${c}) × 100 = ${fmt(pc)}%`]},()=>{cash+=df;r++;box.innerHTML='';box.append(h('div','card',`${df>0?'😄 กำไร':'😢 ขาดทุน'} ${fmt(Math.abs(df))} บาท (${fmt(pc)}%) เงินทุนตอนนี้ ${fmt(cash)} บาท`));const n=h('button','btn',r>=N?'ดูผล 🏁':'รอบต่อไป ➡️');n.onclick=step;box.append(n)})};row.append(bt)});box.append(row)};step()}
+/* แบบทดสอบ */
+function quiz(box){const qs=shuf([1,1,1,2,2,2,3,3,3,4,4,4,4,5,5,5,6,6,6,6]).map(l=>G[l]()),ans=[];let i=0;
+ const go=()=>{box.innerHTML='';if(i>=20){const ok=qs.filter((q,k)=>ans[k]===q.a).length;box.append(h('div','card',`<h2>คะแนนรวม ${ok}/20 ${ok>=16?'🌟':ok>=10?'👍':'💪'}</h2><p>ตอบถูก ${ok} ข้อ · ตอบผิด ${20-ok} ข้อ</p>`));const re=h('button','btn','ทำแบบทดสอบใหม่ 🔁');re.onclick=()=>quiz(box);box.append(re);
+  qs.forEach((q,k)=>{const g=ans[k]===q.a;box.append(h('div','rv'+(g?'':' x'),`<b>${g?'✅':'❌'} ข้อ ${k+1}.</b> ${q.t}<br>คำตอบของคุณ: ${lab(q,ans[k])} · เฉลย: <b>${lab(q,q.a)}</b><br>วิธีคิด: ${q.steps.join(' → ')}`))});return}
+  const q=qs[i];box.append(h('div','prog',`ข้อ ${i+1}/20`),h('div','qt',q.t));const o=h('div','opts');q.o.forEach(v=>{const b=h('button','opt',lab(q,v));b.onclick=()=>{ans[i]=v;i++;go()};o.append(b)});box.append(o)};go()}
+/* หน้า */
+function go(p,n){window.scrollTo(0,0);app.innerHTML='';
+ if(p==='home')app.innerHTML=`<div class="hero"><span class="fl" style="left:4%;top:10%">💯</span><span class="fl" style="right:5%;top:8%;animation-delay:.6s">🪙</span><span class="fl" style="left:8%;bottom:8%;animation-delay:1s">🧮</span><span class="fl" style="right:9%;bottom:10%;animation-delay:1.6s">👕</span><div class="teacher">🧑‍🏫</div><h1>มหัศจรรย์โลกแห่งร้อยละ</h1><h3>คณิตศาสตร์ ชั้นประถมศึกษาปีที่ 5</h3><p>สวัสดีจ้ะ! ครูจะพาไปสำรวจโลกของร้อยละกัน</p><button class="btn" onclick="go('lesson',1)">🚀 เริ่มเรียนรู้</button><button class="btn b" onclick="go('menu')">📚 เลือกบทเรียน</button><button class="btn o" onclick="go('games')">🎮 เกมท้าทายความคิด</button><button class="btn y" onclick="go('quiz')">📝 แบบทดสอบท้ายบท</button></div>`;
+ else if(p==='menu'){app.innerHTML='<h2>📚 เลือกบทเรียน</h2><div class="menu" id="mn"></div>';LT.forEach((t,i)=>{const c=h('div','card mi',`<span class="em">${LE[i]}</span><b>บทที่ ${i+1}</b><br>${t}`);c.onclick=()=>go('lesson',i+1);$('mn').append(c)})}
+ else if(p==='lesson'){app.append(h('h2','',`${LE[n-1]} บทที่ ${n} ${LT[n-1]}`));const b=h('div');app.append(b);L[n](b);const nv=h('div','row');if(n>1){const x=h('button','btn sm b','⬅️ บทก่อนหน้า');x.onclick=()=>go('lesson',n-1);nv.append(x)}const y=h('button','btn sm',n<6?'บทถัดไป ➡️':'ไปทำแบบทดสอบ 📝');y.onclick=()=>n<6?go('lesson',n+1):go('quiz');nv.append(y);app.append(nv)}
+ else if(p==='games'){app.innerHTML='<h2>🎮 เกมท้าทายความคิด</h2><div class="menu"><div class="card mi" onclick="go(\'game\',1)"><span class="em">🃏</span><b>เกมที่ 1</b><br>จับคู่ตัวเลข</div><div class="card mi" onclick="go(\'game\',2)"><span class="em">🛒</span><b>เกมที่ 2</b><br>นักช้อปตัวน้อย</div><div class="card mi" onclick="go(\'game\',3)"><span class="em">🧑‍🍳</span><b>เกมที่ 3</b><br>พ่อค้าแม่ค้าตัวจิ๋ว</div></div>'}
+ else if(p==='game'){const t=['','🃏 จับคู่ตัวเลข','🛒 นักช้อปตัวน้อย','🧑‍🍳 พ่อค้าแม่ค้าตัวจิ๋ว (ทุน 1,000 บาท)'];app.append(h('h2','',t[n]));const b=h('div','card');app.append(b);if(n===1)pairs(b);else if(n===2)series(b,g2gen,6,1);else merchant(b);const x=h('button','btn sm b','⬅️ เลือกเกมอื่น');x.onclick=()=>go('games');app.append(x)}
+ else if(p==='quiz'){app.append(h('h2','','📝 แบบทดสอบท้ายบท 20 ข้อ'));const b=h('div','card');app.append(b);quiz(b)}}
+go('home');
+</script></body></html>
